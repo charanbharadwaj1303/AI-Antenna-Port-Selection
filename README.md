@@ -1,5 +1,7 @@
 # AI Antenna Port Selection
 
+![AI Antenna Port Selection diagram](docs/images/example-flow.svg)
+
 **AI-assisted wireless systems**
 
 A project exploring antenna port selection with AI. No original dataset or model was retrieved.
@@ -31,3 +33,5 @@ Uses only the Python standard library. Tests check example behaviour with synthe
 Original features, dataset, model architecture, train/test split, deployment target, and accuracy are unavailable. The included baseline is not a trained AI model.
 
 No experimental measurements, simulation plots, research achievements, or hardware performance claims are supplied. Individual contributions and collaborator credits require original records.
+
+See the [reproduction and evidence guide](docs/REPRODUCTION.md) and [validation record](docs/VALIDATION.md).
